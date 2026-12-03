@@ -20,13 +20,13 @@ const CLIENT_ID: String = "xyza78912zofMEOJt4Kdk0exG58346w2"
 const CLIENT_SECRET: String = "5Y06jCUboKH1EoC6FVZaF8H2GS9aTNasCGEPOuvXuZY"
 
 # Both ends of the connection must use the same socket name.
-const SOCKET_NAME = "MySocket"
+const SOCKET_NAME = "MPSIMPLE_SOCKET"
 
 # This is the name of the searchable lobby property, not the code itself.
-const ROOM_ATTRIBUTE = "ROOM_CODE"
+const ROOM_ATTRIBUTE = "MPSIMPLE_ROOM"
 
 # Control the maximum number of players
-const MAX_PLAYERS = 20 # Includes the host.
+const MAX_PLAYERS = 100 # Includes the host.
 
 # Keep references so we can disconnect and leave the lobby later.
 var current_lobby: HLobby
